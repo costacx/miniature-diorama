@@ -9,7 +9,7 @@ description: >-
 license: MIT
 metadata:
   author: Ricardo Xalma (CostaCX)
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Miniature Diorama
@@ -39,6 +39,8 @@ Answer, and write the signs, in the user's language.
 7. **Video:** `python3 scripts/capture.py FOLDER video` writes `video.mp4` with sound. With no graphics card, each pose takes a few seconds: 12 seconds of video can need about ten minutes. Watch it before delivering it.
 
 `MANUAL.md` has every tool, a worked example and ready-made prompts.
+
+`references/style.md` has the numbers behind the look, a palette, times and five subjects: read it before you choose colours and speeds. `examples/pizzeria.js` is a second, shorter scene.
 
 ## How it moves
 
